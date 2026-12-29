@@ -2,6 +2,16 @@
 
 First open-source local beta, released under the MIT license.
 
+## Windows installer
+
+[Download Windows x64 setup](https://github.com/himalayansmonk-stack/clipforge/releases/download/v0.5.0-beta.1/ClipForge-0.5.0-beta.1-windows-x64-setup.exe). Run setup, then open **ClipForge** from the Start menu. Setup installs private Python, FFmpeg and Node.js runtimes automatically, with no separate configuration. **Internet is required during installation.** The installer is unsigned and supports Windows 10 (2004+) / Windows 11 x64.
+
+See the [Windows guide](https://github.com/himalayansmonk-stack/clipforge/blob/main/WINDOWS.md) for startup, data, updates and uninstall. Projects are kept in your local application data folder and preserved on update/uninstall. Closing the browser leaves the engine running; use the ClipForge notification-area icon to exit.
+
+[Windows build source](https://github.com/himalayansmonk-stack/clipforge/releases/download/v0.5.0-beta.1/clipforge-0.5.0-beta.1-windows-build-source.zip) · [Windows checksums](https://github.com/himalayansmonk-stack/clipforge/releases/download/v0.5.0-beta.1/WINDOWS-SHA256SUMS.txt) · [Windows test report](https://github.com/himalayansmonk-stack/clipforge/blob/main/WINDOWS_TEST_REPORT.md)
+
+The Windows setup, update, uninstall and private-runtime checks passed, including four original-audio export formats and recoverable jobs. All 45 unit tests also passed under private Python 3.14.11. The Windows build source includes the launcher/installer code, exact dependency locks, package report and corresponding Python dependency source distributions. The original source release and its checksum remain available below.
+
 [Download the source ZIP](https://github.com/himalayansmonk-stack/clipforge/releases/download/v0.5.0-beta.1/clipforge-0.5.0-beta.1-source.zip) · [Setup instructions](https://github.com/himalayansmonk-stack/clipforge#run) · [Test report](https://github.com/himalayansmonk-stack/clipforge/blob/main/RELEASE_CHECKS.md)
 
 ## Included
@@ -14,7 +24,7 @@ First open-source local beta, released under the MIT license.
 
 ## Setup
 
-This is source code, not a packaged desktop installer. Windows is the tested platform. Install Python 3.12+, FFmpeg/FFprobe and Node.js first, then extract the source ZIP and open PowerShell inside `clipforge-0.5.0-beta.1`:
+For the source-code edition, install Python 3.12+, FFmpeg/FFprobe and Node.js first, then extract the source ZIP and open PowerShell inside `clipforge-0.5.0-beta.1`. Windows installer users can skip these source setup steps:
 
 ```powershell
 python -m venv .venv

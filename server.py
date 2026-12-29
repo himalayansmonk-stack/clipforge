@@ -36,7 +36,7 @@ DEMO_LOCK = threading.Lock()
 
 
 def load_env():
-    path = ROOT / '.env'
+    path = Path(os.environ.get('CLIPFORGE_ENV_FILE', str(ROOT / '.env')))
     if path.exists():
         for line in path.read_text(encoding='utf-8').splitlines():
             if '=' in line and not line.strip().startswith('#'):

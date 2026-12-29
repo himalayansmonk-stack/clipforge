@@ -1,0 +1,27 @@
+﻿{
+    "runtimes":  [
+                     {
+                         "archive":  "python-3.14.11-embeddable-amd64.zip",
+                         "url":  "https://www.python.org/ftp/python/3.14.11/python-3.14.11-embeddable-amd64.zip",
+                         "name":  "Python",
+                         "version":  "3.14.11",
+                         "sha256":  "516a66eb4ac3e0ae7d3ec16ae637f7857b4e7e50bfd7655a66a3c483cfbc8c47"
+                     },
+                     {
+                         "archive":  "node-v26.15.1-win-x64.zip",
+                         "url":  "https://nodejs.org/dist/v26.15.1/node-v26.15.1-win-x64.zip",
+                         "name":  "Node.js",
+                         "version":  "v26.15.1",
+                         "sha256":  "d2547f11d5f9b9d227c73ae32ce7c47ea9acfdf1fe77421268909c5e0c37de1e"
+                     },
+                     {
+                         "archive":  "ffmpeg-9.1-essentials_build.zip",
+                         "url":  "https://github.com/GyanD/codexffmpeg/releases/download/9.1/ffmpeg-9.1-essentials_build.zip",
+                         "name":  "FFmpeg",
+                         "version":  "9.1-essentials",
+                         "sha256":  "b9bbbb3acece000cbeec994f856649354e52c773807841e78908374b24d658fd"
+                     }
+                 ],
+    "schema":  1,
+    "architecture":  "windows-x64"
+}

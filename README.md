@@ -6,7 +6,9 @@ Source code is available under the [MIT license](LICENSE). Test recordings and e
 
 ## Download the beta
 
-Get the [v0.5.0-beta.1 source ZIP](https://github.com/himalayansmonk-stack/clipforge/releases/download/v0.5.0-beta.1/clipforge-0.5.0-beta.1-source.zip) or read the [release notes](https://github.com/himalayansmonk-stack/clipforge/releases/tag/v0.5.0-beta.1). Extract the ZIP and open a terminal inside its `clipforge-0.5.0-beta.1` folder. This is a source release that runs on your computer; it is not an installer or hosted service. Windows is the tested platform.
+**Windows users:** [download the Windows x64 installer](https://github.com/himalayansmonk-stack/clipforge/releases/download/v0.5.0-beta.1/ClipForge-0.5.0-beta.1-windows-x64-setup.exe). Run setup, then open **ClipForge** from the Start menu. Setup automatically downloads and configures private Python, FFmpeg and Node.js runtimes; you do not need to set them up separately. Internet is required during installation. See the [Windows guide](WINDOWS.md) for data locations, updates, uninstall and beta limitations.
+
+**Source edition:** get the [v0.5.0-beta.1 source ZIP](https://github.com/himalayansmonk-stack/clipforge/releases/download/v0.5.0-beta.1/clipforge-0.5.0-beta.1-source.zip), extract it and open a terminal inside `clipforge-0.5.0-beta.1`. The instructions below run the source edition. The [Windows build source](https://github.com/himalayansmonk-stack/clipforge/releases/download/v0.5.0-beta.1/clipforge-0.5.0-beta.1-windows-build-source.zip) also includes the launcher and installer code. Both editions run locally; neither deploys a hosted service. Read the [release notes](https://github.com/himalayansmonk-stack/clipforge/releases/tag/v0.5.0-beta.1).
 
 ## Run
 

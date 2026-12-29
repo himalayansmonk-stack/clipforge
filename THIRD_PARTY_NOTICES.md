@@ -1,0 +1,11 @@
+# Third-party software in the Windows edition
+
+ClipForge's application code is licensed under MIT; see LICENSE. Other components retain their own licenses. Setup automatically downloads the runtime archives below directly from their upstream distributors. Their versions, URLs and SHA-256 hashes are recorded in `installer/runtimes.lock.json` and installed as `runtimes.lock.json`.
+
+- **CPython 3.14.11**, Python Software Foundation license and bundled third-party notices. [Distribution](https://www.python.org/downloads/release/python-31411/), [source and license](https://github.com/python/cpython/tree/v3.14.11). Its license is retained inside the installed `runtime` directory.
+- **Node.js v26.15.1**, MIT and bundled third-party notices. [Distribution and checksums](https://nodejs.org/dist/v26.15.1/), [source and license](https://github.com/nodejs/node/tree/v26.15.1). The distribution's LICENSE file is copied into the installed `licenses` directory.
+- **FFmpeg 9.1 essentials build from Gyan**, GPL version 3 or later for this GPL-enabled distribution, including libx264. [Binary distributor and build information](https://www.gyan.dev/ffmpeg/builds/), [upstream distribution](https://github.com/GyanD/codexffmpeg/releases/tag/9.1), [FFmpeg source](https://git.ffmpeg.org/ffmpeg.git/tag/n9.1), [license information](https://ffmpeg.org/legal.html). It is used as a separate command-line executable. The upstream distribution's license/readme files are retained under `licenses`. The setup executable does not embed or mirror the FFmpeg binary archive; setup retrieves the pinned upstream archive directly.
+
+The installer includes Python packages from `requirements.txt` and their resolved dependencies, including yt-dlp, yt-dlp-ejs, Brotli, certifi, requests, urllib3, charset-normalizer, idna, mutagen, pycryptodomex and websockets. Their original distribution metadata and included license files are retained under `packages/*dist-info`; the build records the exact resolved versions and download hashes in `python-packages-report.json`. The release's Windows build source bundle includes that report.
+
+The installer engine is built using Inno Setup 6.7.4. [Project and license](https://github.com/jrsoftware/issrc/tree/is-6_7_4). Its compiler is a build tool and is not installed with ClipForge. No third-party runtime is added to the global PATH.

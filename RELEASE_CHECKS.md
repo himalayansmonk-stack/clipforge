@@ -4,6 +4,8 @@ Tested on Windows with Python 3.12.0, FFmpeg/FFprobe, Node.js and the pinned imp
 
 Release scope: **downloadable local beta**, version `v0.5.0-beta.1`. The server binds to `127.0.0.1`; this release is not a hosted, multi-user paid service. Source downloads and release information are available on the [GitHub release page](https://github.com/himalayansmonk-stack/clipforge/releases/tag/v0.5.0-beta.1).
 
+The Windows installer added after the initial source release is covered separately in [WINDOWS_TEST_REPORT.md](WINDOWS_TEST_REPORT.md). It uses private runtimes and automatically downloads/configures them during setup.
+
 ## Results
 
 | Check | Result |
